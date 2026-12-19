@@ -209,6 +209,7 @@ To test against your local backend, temporarily change `API_BASE` in `script.js`
 
 ---
 
-## Credits
+## Contributors & Credits
 
-This repository is mirrored from [tanishq-latent/Mental-Health-Score](https://github.com/tanishq-latent/Mental-Health-Score), preserving its original commit history and author attribution.
+- **Original Project Author:** [tanishq-latent](https://github.com/tanishq-latent) — ML model, FastAPI backend, frontend, and original commit history ([tanishq-latent/Mental-Health-Score](https://github.com/tanishq-latent/Mental-Health-Score)).
+- **Documentation & Maintenance:** [Rahul Kumar (@jkrahu2005)](https://github.com/jkrahu2005) — comprehensive `README.md` documentation and repository maintenance.
